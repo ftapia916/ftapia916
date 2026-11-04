@@ -15,7 +15,7 @@
  - Google IT Support Professional Certificate</b>
  - Microsoft IT Support Specialist Professional Certificate
  - CourseCareers Information Technology Course Certificate
- - CompTIA A+ Core 1 & 2 (pending)
+ - CompTIA A+ CERTIFIED
 
 <h2> 🤳 Connect with me:</h2>
 
