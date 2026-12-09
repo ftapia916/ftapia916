@@ -8,6 +8,7 @@
   - [Resolving Tickets in osTicket](https://github.com/ftapia916/Resolving-Tickets-in-osTicket.git)
   - [DNS](https://github.com/ftapia916/DNSLab/tree/main)
   - [Active Directory](https://github.com/ftapia916/ActiveDirectory)
+  - [AD File Permissions](https://github.com/ftapia916/AD-File-Permissions.git)
   - [Inspecting Traffic Between Azure Virtual Machines](https://github.com/ftapia916/Inspecting-Traffic-Between-Azure-Virtual-Machines.git)
 - <b>PowerShell</b>
   - [JWipe (Disk Wiping Utility)](https://github.com/ftapia916/Jwipe.Pwrshell)
