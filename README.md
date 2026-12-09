@@ -13,6 +13,7 @@
 <h2>📰 Certifications:</h2>
 
  - CompTIA A+ CERTIFIED
+ - Microsoft AZ-900 CERTIFIED
  - Google IT Support Professional Certificate</b>
  - Microsoft IT Support Specialist Professional Certificate
  - CourseCareers Information Technology Course Certificate
