@@ -6,7 +6,8 @@
   - [How To Use a VPN](https://github.com/ftapia916/How.To.Use.A.VPN/tree/main)
   - [osTicket](https://github.com/ftapia916/osTicketLab/tree/main) <b><i></b></i>
   - [DNS](https://github.com/ftapia916/DNSLab/tree/main)
-  - [Active Directory](https://github.com/ftapia916/ActiveDirectory) 
+  - [Active Directory](https://github.com/ftapia916/ActiveDirectory)
+  - [Inspecting Traffic Between Azure Virtual Machines] (https://github.com/ftapia916/Inspecting-Traffic-Between-Azure-Virtual-Machines.git)
 - <b>PowerShell</b>
   - [JWipe (Disk Wiping Utility)](https://github.com/ftapia916/Jwipe.Pwrshell)
 
