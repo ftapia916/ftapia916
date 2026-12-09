@@ -5,7 +5,7 @@
 - <b>Microsoft Azure</b>
   - [How To Use a VPN](https://github.com/ftapia916/How.To.Use.A.VPN/tree/main)
   - [osTicket](https://github.com/ftapia916/osTicketLab/tree/main) <b><i></b></i>
-  - [Resolving Tickets in osTicket]([https://github.com/ftapia916/osTicketLab/tree/main](https://github.com/ftapia916/Resolving-Tickets-in-osTicket.git))
+  - [Resolving Tickets in osTicket](https://github.com/ftapia916/osTicketLab/tree/main](https://github.com/ftapia916/Resolving-Tickets-in-osTicket.git)
   - [DNS](https://github.com/ftapia916/DNSLab/tree/main)
   - [Active Directory](https://github.com/ftapia916/ActiveDirectory)
   - [Inspecting Traffic Between Azure Virtual Machines](https://github.com/ftapia916/Inspecting-Traffic-Between-Azure-Virtual-Machines.git)
